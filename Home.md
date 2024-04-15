@@ -693,19 +693,24 @@ void MotorController::reverseAssistHandler(char *buffer)
 }
 
 
+
 ##Function
 We use IR senors placed on the edge of the car, which can effectively measure distances in Forward and Backward directions, and use the collected feedback information to judge through Phyton programs which will giving the signal to the Raspberry Pi to mapulate the vehicles , and we give it the ability to detect obstacles. Judge and control the distance to obstacles. When we turn on the recording function, we can use the "Auto Vehicle Reverse Assist" to record data along the way to simulate reverse operations to reduce vehicle damage caused by human losses.
 
 ##During the process
 Prerequisites: We encountered many problems along the way, such as how to place parts, maintenance of cloth parts, program testing and software settings. Here we completed the use of Raspberry Pi to process C++ signal instructions to complete our Through a series of commands, we use the Visual Studio Code software to integrate all the program codes and compile them into debug checks using the Phyton language; in this action, we wrote a Wifi multi-execution Thread encoding allows us to use multiple IPs to upload our instructions simultaneously. When we transmit the command to Wifi and then to the Raspberry Pi, we use this to process various complex actions and program judgments, and by continuously returning data, the car can judge and automatically correct the servo motor to complete the Reverse action process. 
 
+
 ## **Social Media**
 
 During this period we operated social software to explain the production process of our project.
 
 https://www.instagram.com/autorevertx/
+
 https://github.com/sohailjaffer/UofG_ENG5220_Team
+
 https://www.youtube.com/@AutoRevertX/featured
+
 
 ## Conclusion
 
